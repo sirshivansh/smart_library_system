@@ -2,11 +2,20 @@
 
 A **Java console application** built with strict **MVC (Model-View-Controller)** architecture, demonstrating professional-grade software engineering with MySQL database integration, SHA-256 password security, dynamic fine computation, and a premium CLI interface.
 
-> 📖 **Submission & Viva Guide**: For an in-depth technical explanation, ER diagrams, fine calculation formulas, sequence flowcharts, and top 15 Viva Voce Q&As, see [PROJECT_DOCUMENTATION.md](file:///c:/ANP-D6594/WORKSPACED6594/smart_library_system/PROJECT_DOCUMENTATION.md).
+> 📖 **Submission & Viva Guide**: For an in-depth technical explanation, ER diagrams, fine calculation formulas, sequence flowcharts, and top 15 Viva Voce Q&As, see [PROJECT_DOCUMENTATION.md](./PROJECT_DOCUMENTATION.md).
 
 ---
 
 ## 🏗️ Architecture (MVC + DAO Pattern)
+
+```mermaid
+flowchart LR
+    View["Dashboard.java (View / CLI)"] --> Ctrl["Book / Member / Transaction Controllers"]
+    Ctrl --> Svc["Service Layer (Validation & Fine Logic)"]
+    Svc --> DAO["DAO Layer (JDBC Interfaces & Impls)"]
+    DAO --> DB[("MySQL 8.x Database")]
+```
+
 
 ```
 com.shivansh.org
